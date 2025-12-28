@@ -1,0 +1,7 @@
+{
+  "name": "ChedrTaxApp w Onboarding",
+  "description": "Autonomous Tax AI powered by Gemini 3 Pro and Live API for real-time financial assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
